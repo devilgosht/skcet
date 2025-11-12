@@ -1,0 +1,26 @@
+.header {
+  background-color: aqua;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+}
+
+.links {
+  text-decoration: none;
+  margin-left: 20px;
+  color: #333;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.links:hover {
+  color: darkblue;
+}
+
+.brand {
+  font-size: 1.3rem;
+}

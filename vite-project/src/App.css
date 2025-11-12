@@ -1,0 +1,259 @@
+/* body{
+  background-color: aquamarine;
+}
+h1{
+  font-size: 40px;
+}
+.title{
+  text-align: center;
+  color: rebeccapurple;
+  padding-bottom: 5%;
+  border-radius: 20px;
+}
+
+input{
+  height: 70px;
+  width: 40%;
+  margin-bottom: 40px;
+  font-size: 30px;
+}
+.box{
+  text-align: center;
+}
+
+button{
+  height: 70px;
+  width: 80px;
+  margin-bottom: 40px;
+  border-radius: 20%;
+}
+.todos{
+  padding-top: 7%;
+}
+p{
+  font-size: 30px;
+} */
+
+/* 
+===========================
+  🌸 General Page Styling 🌸
+===========================
+
+body {
+  background: linear-gradient(135deg, #a1ffce, #f9f586);
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  color: #5e2b97;
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+.products-container {
+  display: flex;
+  flex-wrap: wrap;            ✅ allows wrapping on smaller screens 
+  justify-content: center;    ✅ centers items horizontally 
+  gap: 30px;
+  width: 90%;
+  margin: 0 auto;
+}
+.product-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  transition: all 0.3s ease;
+  width: 260px;              /* ✅ fixed width for consistent layout 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+.product-image {
+  width: 100%;
+  height: 160px;             /* ✅ smaller and uniform 
+  object-fit: cover;         /* ✅ crops image nicely 
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.product-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #5e2b97;
+  margin-bottom: 10px;
+}
+
+.product-description {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+.product-price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.product-stock {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+button {
+  height: 50px;
+  width: 100%;
+  border-radius: 12px;
+  border: none;
+  background-color: #5e2b97;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #7b36d6;
+  transform: scale(1.05);
+}
+*/
+
+/* 🌐 NAVBAR STYLES */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(90deg, #5e2b97, #7b36d6);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  font-weight: 600;
+}
+
+.nav-btn:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+/* 🔴 Logout button style */
+.logout-btn {
+  background-color: #e63946;
+  border: none;
+}
+
+.logout-btn:hover {
+  background-color: #ff5c5c;
+}
+
+/* 🏡 HOME PAGE */
+.home-container {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #a1ffce, #f9f586);
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+
+.home-content {
+  background-color: white;
+  padding: 50px 70px;
+  border-radius: 25px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+}
+
+.home-content h1 {
+  color: #5e2b97;
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.home-content p {
+  font-size: 1.1rem;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* 💬 LOGIN PAGE */
+.login-container {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #a18cd1, #fbc2eb);
+  font-family: 'Poppins', sans-serif;
+}
+
+.login-form {
+  background: white;
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form input,
+.login-form select {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.login-form button {
+  background-color: #5e2b97;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background-color: #7b36d6;
+}

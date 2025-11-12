@@ -1,0 +1,37 @@
+.prod {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.card {
+  border: 2px solid #ddd;
+  border-radius: 16px;
+  width: 180px;
+  text-align: center;
+  padding: 12px;
+  background-color: #f9f9f9;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+h6 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 0.9rem;
+  color: #555;
+}

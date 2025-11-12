@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "dom": "^0.0.3",
+    "dotenv": "^17.2.3",
+    "react": "^19.2.0",
+    "react-router-dom": "^7.9.5",
+    "route": "^0.2.5"
+  }
+}
